@@ -1,5 +1,5 @@
 const root=self.registration.scope, doc=new URL('index.html',root).href;
-const prefix='physics-a2-', key=prefix+'18da285f82';
+const prefix='physics-a2-', key=prefix+'5f3cba0602';
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const cache=await caches.open(key);
  const res=await fetch(doc,{cache:'reload'});
